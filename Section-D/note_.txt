@@ -1,0 +1,21 @@
+DEBUGGING NOTE - COMPLETE AFTER YOUR OWN TESTING
+
+I tested the original and corrected Python programs.
+
+Test I performed:
+[Write the exact input you entered.]
+
+What happened in the original program:
+[Describe the output or error you observed.]
+
+What happened in the corrected program:
+[Describe the output or error you observed.]
+
+Improvement verified:
+[Explain which validation or exception-handling improvement you personally confirmed.]
+
+Conclusion:
+This activity helped me understand input validation, exception handling,
+testing and debugging in Python.
+
+Important: Replace the bracketed prompts with your own observations.

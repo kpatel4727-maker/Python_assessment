@@ -1,0 +1,7 @@
+Write a simple, beginner-friendly Python program for a food delivery bill.
+- Take a list of food items and their prices, and calculate the subtotal.
+- Ask for the number of previous orders. If it is more than 5, give a 10% loyalty discount on the subtotal.
+- Add 18% GST after the discount, and a flat Rs 30 delivery fee.
+- Print a formatted receipt with each item, subtotal, discount (if any), GST, delivery fee and final amount.
+- Handle invalid inputs such as negative prices and non-numeric order counts.
+also add comments
